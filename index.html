@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D1MT1M - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированный фон с размытыми сферами -->
+    <div class="background-container">
+        <div class="sphere sphere-1"></div>
+        <div class="sphere sphere-2"></div>
+        <div class="sphere sphere-3"></div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 1: HEADER С ИНФОРМАЦИЕЙ ОБ АВТОРЕ -->
+    <!-- ============================================ -->
+    <section class="fullscreen-section header-section">
+        <header class="header">
+            <div class="header-content">
+                <div class="profile-photo-container">
+                    <img src="images/prof.jpg" alt="Дмитрий Ворошков" class="profile-photo">
+                </div>
+
+                <h1 class="title">Дмитрий Ворошков</h1>
+                <p class="subtitle">Frontend Developer | 19 лет</p>
+                
+                <div class="bio-section">
+                    <p class="bio-text">💻 <strong>1 год опыта во фрилансе</strong> — разработка современных веб-интерфейсов для клиентов</p>
+                    <p class="bio-text">📚 <strong>Обучаюсь с 14 лет</strong> — постоянно изучаю новые технологии и лучшие практики frontend-разработки</p>
+                    <p class="bio-text">🎨 <strong>Специализация:</strong> HTML5, CSS3, JavaScript, Responsive Design, UI/UX</p>
+                </div>
+
+                <p class="description">Создаю красивые и функциональные веб-приложения, исследую современные подходы в дизайне и разработке</p>
+            </div>
+        </header>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 2: РЕПОЗИТОРИИ (ДИНАМИЧЕСКАЯ) -->
+    <!-- ============================================ -->
+    <section class="repos-wrapper">
+        <!-- Индикатор загрузки -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Загрузка репозиториев...</p>
+        </div>
+
+        <!-- Сообщение об ошибке -->
+        <div class="error" id="error"></div>
+
+        <!-- Карточки будут вставлены здесь динамически -->
+        <div id="reposContainer"></div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 3: ПОДВАЛ -->
+    <!-- ============================================ -->
+    <section class="fullscreen-section footer-section">
+        <footer class="footer">
+            <div class="footer-content">
+                <h2 class="footer-title">Спасибо за внимание!</h2>
+                <p class="footer-text">&copy; 2026 Дмитрий Ворошков</p>
+                <div class="footer-links">
+                    <a href="https://github.com/D1MT1M1" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
